@@ -32,4 +32,4 @@ All notable changes to this project are listed here. Versions follow
 - **A worked review.** `examples/review-extension.md` shows the report shape
   and the architecture-first ranking on a small MV3 extension.
 
-[Unreleased]: https://github.com/Facta-Dev/beautifulextension/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/Facta-Dev/beautifulextension/compare/v0.1.1...HEAD
