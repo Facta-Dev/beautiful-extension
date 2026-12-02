@@ -1,4 +1,4 @@
-"""Shared helpers for the beautifulextension test suites."""
+"""Shared helpers for the beautiful-extension test suites."""
 
 from __future__ import annotations
 

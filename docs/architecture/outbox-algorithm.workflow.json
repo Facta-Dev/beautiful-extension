@@ -2,7 +2,7 @@
   "schema_version": 2,
   "diagram_type": "workflow",
   "meta": {
-    "title": "beautifulextension — Async Delivery (job queue + alarm drain)",
+    "title": "beautiful-extension — Async Delivery (job queue + alarm drain)",
     "quality_profile": "showcase",
     "output": "outbox-algorithm.workflow.html"
   },

@@ -19,5 +19,5 @@ plugin, the ChatGPT / Codex plugin, and copies installed by hand.
   privacy policy, not this one.
 
 Questions go to
-[GitHub issues](https://github.com/Facta-Dev/beautifulextension/issues). This
+[GitHub issues](https://github.com/Facta-Dev/beautiful-extension/issues). This
 policy changes only through commits to this file, which keep its full history.

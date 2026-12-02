@@ -2,7 +2,7 @@
   "schema_version": 1,
   "diagram_type": "dataflow",
   "meta": {
-    "title": "beautifulextension — Dataflow: chrome.storage → HTTP",
+    "title": "beautiful-extension — Dataflow: chrome.storage → HTTP",
     "quality_profile": "showcase",
     "output": "database-dataflow.dataflow.html"
   },

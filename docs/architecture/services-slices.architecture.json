@@ -2,7 +2,7 @@
   "schema_version": 1,
   "diagram_type": "architecture",
   "meta": {
-    "title": "beautifulextension — Layers & Slices",
+    "title": "beautiful-extension — Layers & Slices",
     "quality_profile": "showcase",
     "output": "services-slices.architecture.html"
   },

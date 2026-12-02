@@ -1,4 +1,4 @@
-# MEMORY.md — beautifulextension
+# MEMORY.md — beautiful-extension
 
 Durable operational memory for this repo: decisions, constraints and
 pointers. One fact per line under the right heading; no transcripts, no

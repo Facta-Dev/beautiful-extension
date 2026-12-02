@@ -2,7 +2,7 @@
   "schema_version": 3,
   "diagram_type": "lifecycle",
   "meta": {
-    "title": "beautifulextension — Worker Runtime Lifecycle",
+    "title": "beautiful-extension — Worker Runtime Lifecycle",
     "quality_profile": "showcase",
     "output": "runtime-lifecycle.lifecycle.html"
   },

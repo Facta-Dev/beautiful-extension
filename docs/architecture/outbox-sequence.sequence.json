@@ -2,7 +2,7 @@
   "schema_version": 1,
   "diagram_type": "sequence",
   "meta": {
-    "title": "beautifulextension — Async Delivery Sequence (alarm drain)",
+    "title": "beautiful-extension — Async Delivery Sequence (alarm drain)",
     "quality_profile": "showcase",
     "output": "outbox-sequence.sequence.html"
   },

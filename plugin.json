@@ -7,8 +7,8 @@
     "name": "Facta-Dev",
     "url": "https://github.com/Facta-Dev"
   },
-  "homepage": "https://github.com/Facta-Dev/beautifulextension",
-  "repository": "https://github.com/Facta-Dev/beautifulextension",
+  "homepage": "https://github.com/Facta-Dev/beautiful-extension",
+  "repository": "https://github.com/Facta-Dev/beautiful-extension",
   "license": "MIT",
   "keywords": [
     "best-practices",
@@ -37,9 +37,9 @@
           "Review extensions with cited rules",
           "Port MV2 or web code to MV3 with the same behavior"
         ],
-        "websiteURL": "https://github.com/Facta-Dev/beautifulextension",
-        "supportURL": "https://github.com/Facta-Dev/beautifulextension/issues",
-        "privacyPolicyURL": "https://github.com/Facta-Dev/beautifulextension/blob/main/PRIVACY.md",
+        "websiteURL": "https://github.com/Facta-Dev/beautiful-extension",
+        "supportURL": "https://github.com/Facta-Dev/beautiful-extension/issues",
+        "privacyPolicyURL": "https://github.com/Facta-Dev/beautiful-extension/blob/main/PRIVACY.md",
         "defaultPrompt": [
           "Review this extension manifest and list what to fix first",
           "Port this MV2 background page to a service worker",

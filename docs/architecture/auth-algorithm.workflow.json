@@ -2,7 +2,7 @@
   "schema_version": 2,
   "diagram_type": "workflow",
   "meta": {
-    "title": "beautifulextension — Trust Algorithm (sender, table, token)",
+    "title": "beautiful-extension — Trust Algorithm (sender, table, token)",
     "quality_profile": "showcase",
     "output": "auth-algorithm.workflow.html"
   },

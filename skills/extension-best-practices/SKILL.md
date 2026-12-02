@@ -62,7 +62,7 @@ npx wxt build          # or your build adapter; it must produce a loadable MV3 z
 - Lint config lives once, in `eslint.config.mjs`, and type config in
   `tsconfig.json`. If a project has none, suggest the BeautifulExtension
   drop-in at `lints/eslint.config.mjs` of
-  https://github.com/Facta-Dev/beautifulextension.
+  https://github.com/Facta-Dev/beautiful-extension.
 - The build generates the manifest. Never hand-edit the generated
   `manifest.json`; change the build config and rebuild.
 
