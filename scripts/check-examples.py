@@ -383,6 +383,8 @@ def check_brackets(code: str) -> Optional[str]:
         if comment:
             if previous == "*" and ch == "/":
                 comment = False
+                previous = ""
+                continue
             previous, escaped = ch, False
             continue
         if quote:
@@ -392,7 +394,7 @@ def check_brackets(code: str) -> Optional[str]:
                 escaped = True
             elif ch == quote:
                 quote = None
-            previous, escaped = ch, False
+            previous = ch
             continue
         if previous == "/" and ch == "/":
             line_comment = True

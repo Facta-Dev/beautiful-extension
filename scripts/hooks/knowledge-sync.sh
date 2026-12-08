@@ -20,9 +20,13 @@ except Exception: pass' 2>/dev/null)
 [ -n "$c" ] && [ -d "$c" ] || exit 0
 root=$(git -C "$c" rev-parse --show-toplevel 2>/dev/null) || exit 0
 [ -z "$root" ] && exit 0
+hash=$(printf '%s' "$root" | python3 -c 'import hashlib,sys; print(hashlib.md5(sys.stdin.read().encode()).hexdigest())')
+t=$(command -v timeout || command -v gtimeout || true)
 (
-  nohup flock -n "/tmp/knowledge-sync-$(printf '%s' "$root" | md5sum | cut -d' ' -f1).lock" \
-    bash -c 'd="$1"; sleep 2; if [ -d "$d/.codegraph" ]; then timeout 120 codegraph sync -q "$d" >/dev/null 2>&1; fi; if [ -f "$d/graphify-out/graph.json" ]; then timeout 600 graphify update "$d" >/dev/null 2>&1; fi' \
-    bash "$root" >/dev/null 2>&1 &
+  nohup flock -n "/tmp/knowledge-sync-$hash.lock" \
+    bash -c 'd="$1"; t="$2"; run() { if [ -n "$t" ]; then "$t" "$@"; else "$@"; fi; }; sleep 2
+if [ -d "$d/.codegraph" ]; then run 120 codegraph sync -q "$d" >/dev/null 2>&1; fi
+if [ -f "$d/graphify-out/graph.json" ]; then run 600 graphify update "$d" >/dev/null 2>&1; fi' \
+    bash "$root" "$t" >/dev/null 2>&1 &
 ) 2>/dev/null
 exit 0

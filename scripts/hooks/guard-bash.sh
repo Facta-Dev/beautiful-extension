@@ -37,7 +37,7 @@ has() { printf '%s' "$cmd" | grep -Eq -- "$1"; }
 has_i() { printf '%s' "$cmd" | grep -Eiq -- "$1"; }
 
 # rm with combined -rf/-fr style flags (any single token containing r and f)
-RM_RF='rm[[:space:]]+-[A-Za-z]*([rR][A-Za-z]*f|f[A-Za-z]*[rR])[A-Za-z]*[[:space:]]+'
+RM_RF='rm[[:space:]]+-[A-Za-z]*([rR][A-Za-z]*f|f[A-Za-z]*[rR])[A-Za-z]*[[:space:]]+(--[[:space:]]+)?'
 # end-of-token: whitespace, JSON-escaped newline, a quote, ':', or end
 T='([[:space:]]|\\n|"|:|$)'
 # optional JSON-escaped quote hugging a quoted target
@@ -54,7 +54,7 @@ if has "${RM_RF}${Q}"'(/(etc|usr|var|bin|lib|opt|boot|dev|home|root|Users)(/[^[:
 fi
 
 # git push --force / -f to main or master (--force-with-lease is only a warn).
-if has 'git[[:space:]]+push[[:space:]]' && has "(main|master)${T}" \
+if has 'git[[:space:]]+push[[:space:]]' && has "(^|[^[:alnum:]_])(main|master)${T}" \
    && has "(\\-\\-force${T}|[[:space:]]-f${T})" \
    && ! has '\-\-force-with-lease'; then
   echo "guard-bash: BLOCKED — force-push to main/master violates the append-only history rule." >&2
@@ -68,7 +68,7 @@ if has 'chmod[[:space:]]+-R[[:space:]]+777'; then
 fi
 
 # dd writing straight to a device node
-if has 'dd[[:space:]][^|;]*of=/dev/'; then
+if has 'dd[[:space:]][^|;]*of=/dev/' && ! has 'of=/dev/(null|zero|full|stdout|stderr|stdin|random|urandom|fd/|pts/)'; then
   echo "guard-bash: BLOCKED — dd of=/dev/* overwrites a raw device." >&2
   exit 2
 fi
