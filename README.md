@@ -22,6 +22,15 @@ extensions on **Manifest V3 + TypeScript**:
 They work with Claude Code, OpenAI Codex, GitHub Copilot, Cursor, Gemini CLI,
 and any other agent that reads the Agent Skills format.
 
+### Changelog
+
+Every change to this repository is recorded in [CHANGELOG.md](CHANGELOG.md) —
+Keep a Changelog format, dated entries, newest first (see CLAUDE.md for the
+convention). Latest, in one line: the sibling registry sweep updated the
+README and the playbooks rule to the twenty-one-implementations series
+(`beautiful-devops-cli`, `-extension` and `-mobile` joined), matching the
+companion packs published for the DEVOPS plays.
+
 ## The playbooks
 
 These skills are the runnable, machine-checked enforcement of the
