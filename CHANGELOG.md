@@ -19,6 +19,15 @@ All notable changes to this project are listed here. Versions follow
 - Established the changelog convention: every change to this repository ships
   a dated entry here in the same change; README.md carries the synthesis and
   link.
+- Added [`design-critique-reviewer`](.claude/agents/client/design-critique-reviewer.md)
+  to `.claude/agents/client/`: a Facta-Dev customization of the ei2
+  `specialist-design` methodology (MIT) that critiques popup, side panel and
+  options surfaces against `PLAYBOOK_CHROME_EXTENSION.md` §3, §7.3 and §10 —
+  the eight ViewModel statuses, MVVM off the RPC client, message-key i18n,
+  WCAG 2.2 AA keyboard-first accessibility, `prefers-color-scheme` theming and
+  per-surface error boundaries — classified `Present / Fabricated / Absent`
+  and reported as severity-ranked, line-anchored findings; provenance recorded
+  in [CREDITS.md](CREDITS.md).
 
 ## [Unreleased]
 
